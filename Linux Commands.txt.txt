@@ -1,0 +1,14 @@
+man
+pwd
+ls
+cd
+mkdir
+rmdir
+touch
+cp
+mv
+rm
+cat
+more
+head
+tail

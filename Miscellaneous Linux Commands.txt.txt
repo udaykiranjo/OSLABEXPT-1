@@ -1,0 +1,11 @@
+date
+cal
+who
+whoami
+echo
+clear
+history
+wc
+sort
+grep
+find
